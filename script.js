@@ -502,6 +502,23 @@ if (activeConfig.potato) {
             ]},
             { id: 'STATIC', name: 'STATIC ⚡️', products: [
                 {
+                    id: 'motor jealy',
+                    name: 'motor jealy',
+                    farm: '👨🏻‍🌾 Mozart',
+                    strains: [ ],
+                    description: '',
+                    image: 'ProductMJ.jpg',
+                    video: 'VideoMJ.mp4',
+                    tarifs: [
+                        {weight: '1g (Sur Place) ', price: 20}, 
+                        {weight: '5g', price: 90}, 
+                        {weight: '10g', price: 170},
+                        {weight: '25g', price: 270}, 
+                        {weight: '50g', price: 500}, 
+                        {weight: '100g', price: 950}, 
+                    ]
+                },
+                {
                     id: 'clementine slush',
                     name: 'clementine slush',
                     farm: '👨🏻‍🌾 Jérôme génétique',
@@ -668,6 +685,23 @@ if (activeConfig.potato) {
                 }, */
             ]},
             { id: 'FROZEN', name: 'FROZEN ❄️', products: [
+                {
+                    id: 'icc x runtz, Hash burger',
+                    name: 'icc x runtz, Hash burger', // Différencié
+                    farm: '👨🏻‍🌾 Mozart',
+                    strains: [],
+                    description: '',
+                    image: 'ProductIRH.jpg',
+                    video: 'VideoIRH.mp4',
+                    tarifs: [
+                        {weight: '1,5g (Sur Place)', price: 20}, 
+                        {weight: '5g', price: 70},
+                        {weight: '10g', price: 130},
+                        {weight: '25g', price: 240}, 
+                        {weight: '50g', price: 450}, 
+                        {weight: '100g', price: 860}, 
+                        ]
+                },
                  {
                     id: 'GELATO 41 ❄️',
                     name: 'FROZEN PDS ❄️', // Différencié
