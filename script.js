@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
         },
         'strong72': { 
             phone: '34663585577', // Laissé vide = Pas de bouton WhatsApp
-            telegram: 'https://t.me/meet_uup2',
+            telegram: 'https://t.me/midi_midi_2',
             name: 'StrongHouse72',
             logo: 'LogoStrong.png',
             bgImage: 'FondStrong.jpg',
