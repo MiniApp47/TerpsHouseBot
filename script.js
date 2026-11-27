@@ -54,12 +54,12 @@ document.addEventListener('DOMContentLoaded', function () {
         'bxl': { 
             phone: '447541995981', 
             telegram: 'https://t.me/terphousebxl',
-            name: 'TerpsHouseBxl',
-            logo: 'LogoBxl.png',
-            bgImage: 'Fondecran2.jpg',
+            name: 'TerpsHouse 28',
+            logo: 'Logo28.png',
+            bgImage: 'FondT28.jpg',
             theme: { 
-                main: '#ffce00', 
-                bg: 'linear-gradient(90deg, #000000 0%, #ffce00 50%, #ed2939 100%)',
+                main: '#0037ff', 
+                bg: 'linear-gradient(90deg, #000000 0%, #0037ff 50%, #1b9355 100%)',
                 // NOUVEAU : Le dégradé spécifique pour les sous-catégories BXL
                 farmBg: 'linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(255,206,0,0.5) 50%, rgba(237,41,57,0.7) 100%)',
                 shadow: 'rgb(255 206 0 / 70%)' 
