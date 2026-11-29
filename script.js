@@ -1304,8 +1304,8 @@ if (activeConfig.potato) {
                 farm: 'StrongSelection 🏆',
                 strains: [], // Plus de sélection
                 description: '',
-                image: 'ProductOl.png',
-                video: 'VideoOl.mov',
+                image: 'ProductOOL.jpg',
+                video: 'VideoOOL.mov',
                 tarifs: [
                     {weight: '1g', price: 50},
                     {weight: '5g', price: 220},
