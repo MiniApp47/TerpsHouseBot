@@ -833,6 +833,24 @@ if (activeConfig.potato) {
             ]},
             { id: 'DRY_120', name: 'DRY 120u 🛖', products: [
                 {
+                    id: 'black cherry',
+                    name: 'Black Cherry 🍒', 
+                    farm: '🧬 Jebli Farm',
+                    strains: [],
+                    description: '',
+                    image: 'ProductBC.jpg',
+                    video: 'VideoBC.mp4',
+                    videos: ['VideoBC1.mp4'],
+                    tarifs: [
+                        {weight: '2g (Sur Place)', price: 20}, 
+                        {weight: '5g', price: 50},
+                        {weight: '10g', price: 90}, 
+                        {weight: '25g', price: 210}, 
+                        {weight: '50g', price: 320},
+                        {weight: '100g', price: 550},
+                    ]
+                },
+                {
                     id: 'DRY_120_E',
                     name: 'DRY (120u) 🏴‍☠️', 
                     farm: '🧬 PDS',
@@ -983,6 +1001,21 @@ if (activeConfig.potato) {
                 } */
             ]},
             { id: 'JAUNE', name: 'JAUNE 🧽', products: [
+                {
+                    id: 'Full met',
+                    name: 'Full met 🍁',
+                    farm: '👨🏻‍🌾 Jack Farme',
+                    strains: [],
+                    description: 'Pour vous faire patienter le retour du jaune on vous a mi sa au même prix 💨',
+                    image: 'ProductFM.jpg',
+                    video: 'VideoFM.mp4',
+                    videos: ['VideoFM1.mp4'],
+                    tarifs: [
+                        {weight: '2,5g (Sur Place)', price: 20}, 
+                        {weight: '5g', price: 40}, 
+                        {weight: '10g', price: 60}, 
+                    ]
+                },
                 {
                     id: 'Mousse 🧽',
                     name: 'Mousse 🧽',
