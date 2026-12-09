@@ -1002,6 +1002,24 @@ if (activeConfig.potato) {
             ]},
             { id: 'JAUNE', name: 'JAUNE 🧽', products: [
                 {
+                    id: 'jul oasis',
+                    name: 'jul oasis 🏝️',
+                    farm: '🧬 Sélection Premium',
+                    strains: [],
+                    description: 'Jul Oasis est une variété de cannabis hybride qui offre un équilibre parfait entre relaxation et stimulation mentale. Elle est connue pour ses arômes fruités et sucrés, avec des notes d’agrumes et de baies, ainsi que pour ses effets euphorisants et créatifs. C’est une excellente option pour ceux qui cherchent à se détendre tout en restant productifs et inspirés.',
+                    image: 'ProductJL.jpg',
+                    video: 'VideoJL.mp4',
+                    videos: ['VideoJL1.mp4'],
+                    tarifs: [
+                        {weight: '2,5g (Sur Place)', price: 20}, 
+                        {weight: '5g', price: 30}, 
+                        {weight: '10g', price: 50}, 
+                        {weight: '25g', price: 110}, 
+                        {weight: '50g', price: 180}, 
+                        {weight: '100g', price: 310}
+                    ]
+                },
+                {
                     id: 'Full met',
                     name: 'Full met 🍁',
                     farm: '👨🏻‍🌾 Jack Farme',
@@ -1014,22 +1032,6 @@ if (activeConfig.potato) {
                         {weight: '2,5g (Sur Place)', price: 20}, 
                         {weight: '5g', price: 40}, 
                         {weight: '10g', price: 60}, 
-                    ]
-                },
-                {
-                    id: 'Mousse 🧽',
-                    name: 'Mousse 🧽',
-                    farm: '👨🏻‍🌾 Jebli farm',
-                    strains: [],
-                    description: 'La Mousse est une variété de cannabis hybride Elle est connue pour ses arômes citronnés, terreux et légèrement diesel, ainsi que pour ses effets puissants mêlant euphorie mentale et relaxation du corps. Très populaire dans la culture cannabis, elle a servi de base à de nombreuses autres strains modernes. 🌿💨',
-                    image: 'ProductM.png',
-                    video: 'VideoM.mov',
-                    tarifs: [
-                        {weight: '2,1g (Sur Place)', price: 20}, 
-                        {weight: '5g', price: 30}, 
-                        {weight: '10g', price: 50}, 
-                        {weight: '50g', price: 150}, 
-                        {weight: '100g', price: 260}
                     ]
                 },
                /*  {
