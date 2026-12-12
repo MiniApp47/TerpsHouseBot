@@ -1051,6 +1051,24 @@ if (activeConfig.potato) {
     {
         id: 'WEED', name: '🌿 WEED', type: 'Weed', quality: '🌿 Fleurs', image: 'CategT72Weed.png',
         farms: [
+              { id: 'WeedCanadiene', name: 'Weed Canadiene 🇨🇦', products: [
+                {
+                    id: 'GOD BUD',
+                    name: 'GOD BUD 🍁', // Déjà unique, on retire juste les strains
+                    farm: 'Weed Canadiene 🇨🇦',
+                    strains: [], // Plus de sélection
+                    description: '',
+                    image: 'ProductGBU.jpg',
+                    video: 'VideoGBU.mp4',
+                    tarifs: [
+                        {weight: '1,5g (Sur Place)', price: 20}, 
+                        {weight: '3,5g', price: 50}, 
+                        {weight: '5g', price: 70},
+                        {weight: '10g', price: 130}, 
+                    ]
+                }
+            ]
+        },
             { id: 'CALI_US', name: 'CALI US 🇺🇸', products: [
                 {
                     id: 'ICE CREAM CAKE',
