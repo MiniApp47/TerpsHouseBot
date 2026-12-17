@@ -66,11 +66,11 @@ document.addEventListener('DOMContentLoaded', function () {
             },
             categoryImages: { 'HASH': 'CategT72Hash.png', 'WEED': 'CategT72Weed.png', 'AUTRE': 'CategT73Autre.png' }
         },
-        '37': { 
+        '35': { 
             phone: '', 
-            telegram: 'https://t.me/terpcommande37',     
-            name: 'TerpsHouse37',
-            logo: 'LogoT37.jpg',
+            telegram: 'https://t.me/terpcommande35',     
+            name: 'TerpsHouse35',
+            logo: 'LogoT35.jpg',
             bgImage: 'Fondecran2.jpg',
             theme: { main: '#f3cb02bf', shadow: '#f3bb06' },
             categoryImages: { 'HASH': 'CategT72Hash.png', 'WEED': 'CategT72Weed.png', 'AUTRE': 'CategT73Autre.png' }
@@ -184,12 +184,12 @@ if (activeConfig.phone) {
     activeContactLinks.push({ url: `https://wa.me/${activeConfig.phone}`, className: 'whatsapp', text: "WHATSAPP 📞" });
 }
 
-// Règle 2 : S'il y a un Telegram unique (BXL, 37, Strong)
+// Règle 2 : S'il y a un Telegram unique (BXL, 35, Strong)
 // Règle 2 : S'il y a un Telegram Info général (Pour la page Links)
 if (activeConfig.telegramInfo) {
     activeContactLinks.push({ url: activeConfig.telegramInfo, className: 'telegram', text: "TÉLÉGRAM 📣" });
 } else if (activeConfig.telegram) {
-    // Fallback pour BXL / 37 / Strong qui n'ont qu'un seul lien Telegram
+    // Fallback pour BXL / 35 / Strong qui n'ont qu'un seul lien Telegram
     activeContactLinks.push({ url: activeConfig.telegram, className: 'telegram', text: "TÉLÉGRAM 💙" });
 }
 
@@ -1235,10 +1235,10 @@ if (activeConfig.potato) {
     }
 ];
 
-    // Menu TOURS (37)
-    const catalog37 = [
+    // Menu TOURS (35)
+    const catalog35 = [
             {
-                id: 'HASH', name: '🍫 HASH', type: 'Hash', quality: '🍫 Hashish', image: 'Categ37Hash.png',
+                id: 'HASH', name: '🍫 HASH', type: 'Hash', quality: '🍫 Hashish', image: 'Categ35Hash.png',
                 farms: [
                    /*  { id: 'STATIC_US', name: 'STATIC US 🇺🇸', products: [
                         
@@ -1444,7 +1444,7 @@ const menuRouter = {
     '75': catalog75,
     'bxl': catalogBxl,
     '72': catalog72,
-    '37': catalog37,
+    '35': catalog35,
     'strong72': catalogStrong
 };
 
