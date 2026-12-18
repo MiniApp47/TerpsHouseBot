@@ -1405,6 +1405,24 @@ if (activeConfig.potato) {
         { id: 'MDMA', name: '💊 MDMA', type: 'MDMA', quality: 'Premium', image: 'CategMdma.png', products: [] },
         { id: 'TAZ', name: '⚡️ TAZ', type: 'Taz', quality: 'Premium', image: 'CategTaz.png', products: [
             {
+                id: 'Orange Kush',
+                name: 'Orange Kush 🍊',
+                farm: 'StrongSelection 🏆',
+                strains: [], // Plus de sélection
+                description: 'Taz 180',
+                image: 'ProductOK.jpg',
+                video: 'VideoOK.mp4',
+                tarifs: [
+                    {weight: '1 🍬', price: 10},
+                    {weight: '5 🍬', price: 40},
+                    {weight: '10 🍬', price: 70},
+                    {weight: '25 🍬', price: 120},
+                    {weight: '50 🍬', price: 200},
+                    {weight: '100 🍬', price: 350},
+                    {weight: '+ privé', price: 0},
+                ]
+            },
+            {
                 id: 'Batman',
                 name: 'Batman rose',
                 farm: 'StrongSelection 🏆',
